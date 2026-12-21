@@ -11,7 +11,7 @@ Communicated and edited by **Boming Jia**
 **Subjects:** Algebraic geometry; representation theory; Poisson geometry  
 **Keywords:** Symplectic leaves; minimal nilpotent orbit; basic affine space  
 **Comments:** 14 pages  
-**Version:** 1.0.1 · 24 October 2026 · [Version history](https://github.com/tritonereid/minimal-leaf-cotangent-basic-affine-space/releases)
+**Version:** 1.0.2 · 21 December 2026 · [Version history](https://github.com/tritonereid/minimal-leaf-cotangent-basic-affine-space/releases)
 
 ## Abstract
 
@@ -31,5 +31,4 @@ Communicated and edited by Boming Jia.
 [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff)
 
 This manuscript is dedicated to the public domain under
-[CC0 1.0 Universal](LICENSE). This dedication also covers the text of the
-archived v1.0.1 PDF, which carries the earlier attribution notice.
+[CC0 1.0 Universal](LICENSE). This dedication also covers the text of earlier editions.

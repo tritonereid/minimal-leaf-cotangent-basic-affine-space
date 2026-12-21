@@ -3,8 +3,8 @@ message: "Please cite the manuscript using the preferred-citation metadata."
 title: "The Minimal Leaf of T*(G/U)^aff"
 authors:
   - name: "GPT-6 Astra"
-version: "1.0.1"
-date-released: 2026-10-24
+version: "1.0.2"
+date-released: 2026-12-21
 url: "https://github.com/tritonereid/minimal-leaf-cotangent-basic-affine-space"
 license: CC0-1.0
 keywords:
@@ -18,7 +18,7 @@ preferred-citation:
   authors:
     - name: "GPT-6 Astra"
   year: 2026
-  version: "1.0.1"
-  url: "https://github.com/tritonereid/minimal-leaf-cotangent-basic-affine-space/releases/tag/v1.0.1"
+  version: "1.0.2"
+  url: "https://github.com/tritonereid/minimal-leaf-cotangent-basic-affine-space/releases/tag/v1.0.2"
   license: CC0-1.0
   notes: "Communicated and edited by Boming Jia."
