@@ -132,7 +132,7 @@ def publish(api, repository, source_sha, branch, version, pdf):
                 "**GPT-6 Astra**  \nCommunicated and edited by **Boming Jia**\n\n"
                 f"[Read PDF](https://github.com/{repository}/blob/{tag}/{filename}) · "
                 f"[TeX source](https://github.com/{repository}/tree/{tag}/source)\n\n"
-                "14 pages. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+                "14 pages. Dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)."
             ),
         })
     asset = next((asset for asset in release["assets"] if asset["name"] == filename), None)

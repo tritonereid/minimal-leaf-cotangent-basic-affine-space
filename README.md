@@ -30,5 +30,6 @@ Communicated and edited by Boming Jia.
 
 [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff)
 
-This manuscript is available under the
-[Creative Commons Attribution 4.0 International License](LICENSE).
+This manuscript is dedicated to the public domain under
+[CC0 1.0 Universal](LICENSE). This dedication also covers the text of the
+archived v1.0.1 PDF, which carries the earlier attribution notice.

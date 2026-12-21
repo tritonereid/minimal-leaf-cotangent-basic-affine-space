@@ -6,8 +6,7 @@ authors:
 version: "1.0.1"
 date-released: 2026-10-24
 url: "https://github.com/tritonereid/minimal-leaf-cotangent-basic-affine-space"
-license:
-  - CC-BY-4.0
+license: CC0-1.0
 keywords:
   - Poisson geometry
   - symplectic leaves
@@ -21,5 +20,5 @@ preferred-citation:
   year: 2026
   version: "1.0.1"
   url: "https://github.com/tritonereid/minimal-leaf-cotangent-basic-affine-space/releases/tag/v1.0.1"
-  license: CC-BY-4.0
+  license: CC0-1.0
   notes: "Communicated and edited by Boming Jia."
